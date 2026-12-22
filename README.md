@@ -10,6 +10,8 @@ If you only see Beast Bowl, open **Downloads → Check for updates**. Once the l
 
 Each game updates independently. The launcher checks when you open it. To install an available update, close that game, choose **Update** and confirm. Each update downloads the full game. The launcher verifies it before switching builds.
 
+Starting with 1.1.1, interrupted game downloads retry automatically. If you close the launcher during a download, choose **Install** or **Update** again when you reopen it to resume. Use **Downloads → Copy download link** to share the public ZIP. Share the chat invite separately with people you know.
+
 For **Emberwake**, select **Maincloud** on the connection screen. The online playtest uses the client built for the live server. The launcher gallery previews newer areas and quests still in development. Launcher chat and the in-game account are separate.
 
 No GitHub account is required. Windows may display an unknown publisher warning because the executable does not have a Windows code-signing certificate. Use the download link above. The JSON manifests and game parts are for the launcher.
