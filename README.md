@@ -28,4 +28,10 @@ From then on, keep that folder and shortcut. The launcher downloads new versions
 2. Give your friend your player name. One of you selects **Add friend**, enters the other’s name and chooses **Send request**.
 3. Accept the incoming request using the green checkmark. Select your friend’s name to chat.
 
+In **1.2.0**, choose the smile button to add emoji and press Enter to send. You can search your friends, see what they’re playing and switch conversations without losing an unsent draft during the session.
+
+Keep the launcher open. Select **Compact chat** beside Friends, or press **Ctrl+Shift+Space** during a game you started from the launcher. Press the shortcut again to return. If the game uses exclusive fullscreen or the shortcut is taken, use **Alt+Tab**. Windowed or borderless mode works best if you want to see both at once.
+
+Friends can be in different games. Direct messages stay separate from a game's team, local and public chat channels.
+
 Chat is optional. Accepted friends can see your online status and game activity. The service stores messages and the operator can read them. Removing a friend stops new messages and presence sharing. It leaves earlier messages on the server. Sign-in is tied to this PC and Windows account. There is currently no password recovery.
